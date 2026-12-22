@@ -1,4 +1,6 @@
-# Crypto Automation Worker
+# Crypto Automation Worker (sample)
+
+> Sample project. It is not deployed or maintained, and it contains no real keys. To try it, copy `.dev.vars.example` to `.dev.vars` and use your own test keys. Never commit `.dev.vars` or `wrangler.toml`.
 
 A Cloudflare Worker that provides automated crypto market analysis and trading recommendations via Telegram using KuCoin API and Google Gemini AI.
 
